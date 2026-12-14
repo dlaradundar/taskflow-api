@@ -1,6 +1,0 @@
-{
-  "summary":  "TASKFLOW Görev ve Proje Yönetim Sistemi için tam kapsamlı Node.js + Express REST API, yerel JSON kalıcı depolama, Logger ve Validation middleware katmanları, koyu/açık temalı ekip görev paneli, canlı API test aracı, raporlama ekranı ve teslim dokümantasyon merkezinin uygulama planı.",
-  "updatedAt":  "2026-12-11T10:30:26.949051524Z",
-  "requestFeedback":  true,
-  "userFacing":  true
-}
