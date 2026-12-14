@@ -1,0 +1,6 @@
+{
+  "name": "TASKFLOW",
+  "description": "Node.js ve Express.js tabanlı Görev ve Proje Yönetim Sistemi REST API, canlı API test aracı, istek günlüğü, raporlama ve teslim dokümantasyonu çalışma alanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

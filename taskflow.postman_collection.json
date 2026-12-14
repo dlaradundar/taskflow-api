@@ -1,0 +1,215 @@
+{
+  "info": {
+    "_postman_id": "a6f7f29d-91d4-4c6e-9c2a-taskflow2026",
+    "name": "TASKFLOW — Görev ve Proje Yönetim Sistemi API",
+    "description": "Node.js ile Backend Programlama Bitirme Projesi için tüm zorunlu CRUD, isteğe bağlı filtreleme/arama/sayfalama, validation (400) ve raporlama uç noktaları.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "taskId",
+      "value": "TSK-101"
+    }
+  ],
+  "item": [
+    {
+      "name": "01. Zorunlu CRUD",
+      "item": [
+        {
+          "name": "Görev Ekle (POST /tasks)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{baseUrl}}/tasks", "host": ["{{baseUrl}}"], "path": ["tasks"] },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Postman CRUD test görevini oluştur\",\n  \"description\": \"Görev ekleme, listeleme, detay, güncelleme ve silme uç noktalarının doğrulanması.\",\n  \"priority\": \"high\",\n  \"assignee\": \"Musa\",\n  \"project\": \"Kalite Güvence\",\n  \"dueDate\": \"2026-12-24\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Tüm Görevleri Listele (GET /tasks)",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "{{baseUrl}}/tasks", "host": ["{{baseUrl}}"], "path": ["tasks"] }
+          }
+        },
+        {
+          "name": "Görev Detayı (GET /tasks/:id)",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "{{baseUrl}}/tasks/{{taskId}}", "host": ["{{baseUrl}}"], "path": ["tasks", "{{taskId}}"] }
+          }
+        },
+        {
+          "name": "Görevi Tam Güncelle (PUT /tasks/:id)",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{baseUrl}}/tasks/{{taskId}}", "host": ["{{baseUrl}}"], "path": ["tasks", "{{taskId}}"] },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Backend Express sunucu mimarisini kur ve belgele\",\n  \"description\": \"Katmanlı Express mimarisi tamamlandı ve endpoint tablosu güncellendi.\",\n  \"status\": \"completed\",\n  \"priority\": \"high\",\n  \"assignee\": \"Musa\",\n  \"project\": \"TaskFlow API\",\n  \"dueDate\": \"2026-12-08\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Görevi Kısmi Güncelle (PATCH /tasks/:id)",
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{baseUrl}}/tasks/TSK-106", "host": ["{{baseUrl}}"], "path": ["tasks", "TSK-106"] },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"in_progress\",\n  \"priority\": \"high\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Görev Sil (DELETE /tasks/:id)",
+          "request": {
+            "method": "DELETE",
+            "url": { "raw": "{{baseUrl}}/tasks/TSK-109", "host": ["{{baseUrl}}"], "path": ["tasks", "TSK-109"] }
+          }
+        }
+      ]
+    },
+    {
+      "name": "02. İsteğe Bağlı Filtreleme, Arama ve Sayfalama",
+      "item": [
+        {
+          "name": "Duruma Göre Filtrele (completed)",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/tasks?status=completed",
+              "host": ["{{baseUrl}}"],
+              "path": ["tasks"],
+              "query": [{ "key": "status", "value": "completed" }]
+            }
+          }
+        },
+        {
+          "name": "Önceliğe Göre Filtrele (high)",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/tasks?priority=high",
+              "host": ["{{baseUrl}}"],
+              "path": ["tasks"],
+              "query": [{ "key": "priority", "value": "high" }]
+            }
+          }
+        },
+        {
+          "name": "Görev Arama (keyword=backend)",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/tasks/search?keyword=backend",
+              "host": ["{{baseUrl}}"],
+              "path": ["tasks", "search"],
+              "query": [{ "key": "keyword", "value": "backend" }]
+            }
+          }
+        },
+        {
+          "name": "Kullanıcı Bazlı Listeleme (musa)",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "{{baseUrl}}/tasks/assignee/musa", "host": ["{{baseUrl}}"], "path": ["tasks", "assignee", "musa"] }
+          }
+        },
+        {
+          "name": "Sayfalama (page=1&limit=4)",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/tasks?page=1&limit=4",
+              "host": ["{{baseUrl}}"],
+              "path": ["tasks"],
+              "query": [
+                { "key": "page", "value": "1" },
+                { "key": "limit", "value": "4" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Sıralama (sort=createdAt&order=asc)",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/tasks?sort=createdAt&order=asc",
+              "host": ["{{baseUrl}}"],
+              "path": ["tasks"],
+              "query": [
+                { "key": "sort", "value": "createdAt" },
+                { "key": "order", "value": "asc" }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "03. İsteğe Bağlı Doğrulama (400 Bad Request)",
+      "item": [
+        {
+          "name": "Eksik/Geçersiz Alan Testi",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{baseUrl}}/tasks", "host": ["{{baseUrl}}"], "path": ["tasks"] },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"A\",\n  \"description\": \"\",\n  \"priority\": \"urgent\",\n  \"assignee\": \"\"\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "04. İsteğe Bağlı Raporlama Servisleri",
+      "item": [
+        {
+          "name": "Tamamlanan Görevler (GET /reports/completed)",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "{{baseUrl}}/reports/completed", "host": ["{{baseUrl}}"], "path": ["reports", "completed"] }
+          }
+        },
+        {
+          "name": "Bekleyen Görevler (GET /reports/pending)",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "{{baseUrl}}/reports/pending", "host": ["{{baseUrl}}"], "path": ["reports", "pending"] }
+          }
+        },
+        {
+          "name": "Genel Sistem Özeti (GET /reports/summary)",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "{{baseUrl}}/reports/summary", "host": ["{{baseUrl}}"], "path": ["reports", "summary"] }
+          }
+        }
+      ]
+    },
+    {
+      "name": "05. Logger Kayıtları",
+      "item": [
+        {
+          "name": "İstek Loglarını Getir (GET /api/logs)",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "{{baseUrl}}/api/logs", "host": ["{{baseUrl}}"], "path": ["api", "logs"] }
+          }
+        }
+      ]
+    }
+  ]
+}

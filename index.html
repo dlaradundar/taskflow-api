@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow — Görev ve Proje Yönetimi</title>
+    <meta
+      name="description"
+      content="Node.js ve Express.js tabanlı Görev ve Proje Yönetim Sistemi REST API, canlı API test aracı, istek günlüğü, raporlama ve dokümantasyon arayüzü."
+    />
+    <meta property="og:title" content="TaskFlow — Görev ve Proje Yönetimi" />
+    <meta
+      property="og:description"
+      content="Node.js ve Express.js tabanlı Görev ve Proje Yönetim Sistemi REST API ve ekip yönetim arayüzü."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('taskflow-theme-v2');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-canvas text-ink antialiased selection:bg-brand/20 selection:text-ink">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

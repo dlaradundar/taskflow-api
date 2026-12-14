@@ -1,0 +1,66 @@
+[
+  {
+    "id": "672d7047-77d8-4723-858c-27dc6c562f48",
+    "method": "DELETE",
+    "endpoint": "/tasks/TSK-109",
+    "statusCode": 200,
+    "durationMs": 7.3,
+    "timestamp": "2026-12-14T19:34:03.462Z"
+  },
+  {
+    "id": "f086515c-6eab-4e04-865b-4ee3ec287e6a",
+    "method": "PATCH",
+    "endpoint": "/tasks/TSK-106",
+    "statusCode": 200,
+    "durationMs": 13.1,
+    "timestamp": "2026-12-14T19:31:40.826Z"
+  },
+  {
+    "id": "bc9f03d4-7891-4467-b76b-d2d6c97d3d43",
+    "method": "PUT",
+    "endpoint": "/tasks/TSK-101",
+    "statusCode": 200,
+    "durationMs": 7.6,
+    "timestamp": "2026-12-14T19:30:15.706Z"
+  },
+  {
+    "id": "bb33ea73-b855-4bbe-a1ff-fd43109084fc",
+    "method": "GET",
+    "endpoint": "/tasks/TSK-101",
+    "statusCode": 200,
+    "durationMs": 2.1,
+    "timestamp": "2026-12-14T19:29:14.013Z"
+  },
+  {
+    "id": "af003cbe-c5ca-4302-a12b-ca1ad5dc119a",
+    "method": "GET",
+    "endpoint": "/tasks",
+    "statusCode": 200,
+    "durationMs": 2.2,
+    "timestamp": "2026-12-14T19:26:15.300Z"
+  },
+  {
+    "id": "d71f9b88-e378-45b0-89d1-0a3204b536f5",
+    "method": "POST",
+    "endpoint": "/tasks",
+    "statusCode": 201,
+    "durationMs": 8.5,
+    "timestamp": "2026-12-14T19:25:01.095Z"
+  },
+  {
+    "id": "8ce44ee2-00ad-4be7-ae21-66e41ce9baf4",
+    "method": "GET",
+    "endpoint": "/reports/summary",
+    "statusCode": 200,
+    "durationMs": 6.3,
+    "timestamp": "2026-12-14T19:19:55.545Z"
+  },
+  {
+    "id": "795f8bc4-ee9b-46a4-9a65-eebc26cda743",
+    "method": "GET",
+    "endpoint": "/tasks?sort=createdAt&order=desc&page=1&limit=8",
+    "statusCode": 200,
+    "durationMs": 5.7,
+    "timestamp": "2026-12-14T19:19:55.543Z"
+  }
+]

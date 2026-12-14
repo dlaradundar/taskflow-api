@@ -1,0 +1,98 @@
+[
+  {
+    "id": "TSK-101",
+    "title": "Backend Express sunucu mimarisini kur ve belgele",
+    "description": "Katmanlı Express mimarisi tamamlandı ve endpoint tablosu güncellendi.",
+    "status": "completed",
+    "priority": "high",
+    "assignee": "Musa",
+    "project": "TaskFlow API",
+    "dueDate": "2026-12-08",
+    "createdAt": "2026-12-01T09:15:00.000Z",
+    "updatedAt": "2026-12-14T19:30:15.708Z"
+  },
+  {
+    "id": "TSK-102",
+    "title": "Görev CRUD uç noktalarını tamamla",
+    "description": "POST /tasks, GET /tasks, GET /tasks/:id, PUT /tasks/:id, PATCH /tasks/:id ve DELETE /tasks/:id işlemleri yerel JSON dosyasıyla çalışacak şekilde geliştirilsin.",
+    "status": "completed",
+    "priority": "high",
+    "assignee": "Musa",
+    "project": "TaskFlow API",
+    "dueDate": "2026-12-10",
+    "createdAt": "2026-12-02T10:30:00.000Z",
+    "updatedAt": "2026-12-05T16:45:00.000Z"
+  },
+  {
+    "id": "TSK-103",
+    "title": "İstek Logger middleware katmanını yaz",
+    "description": "Her API çağrısının HTTP metodu, endpoint adresi, durum kodu, yanıt süresi ve zaman damgası hem konsola hem logs.json dosyasına kaydedilsin.",
+    "status": "completed",
+    "priority": "medium",
+    "assignee": "Zeynep",
+    "project": "Altyapı",
+    "dueDate": "2026-12-11",
+    "createdAt": "2026-12-03T11:00:00.000Z",
+    "updatedAt": "2026-12-06T09:50:00.000Z"
+  },
+  {
+    "id": "TSK-104",
+    "title": "Validation middleware hata mesajlarını standardize et",
+    "description": "title, description, priority ve assignee alanları eksik veya geçersiz gönderildiğinde açıklayıcı Türkçe alan mesajlarıyla 400 Bad Request döndürülsün.",
+    "status": "in_progress",
+    "priority": "high",
+    "assignee": "Elif",
+    "project": "TaskFlow API",
+    "dueDate": "2026-12-14",
+    "createdAt": "2026-12-05T08:40:00.000Z",
+    "updatedAt": "2026-12-09T13:10:00.000Z"
+  },
+  {
+    "id": "TSK-105",
+    "title": "Backend arama ve sayfalama sorgularını test et",
+    "description": "GET /tasks/search?keyword=backend, durum ve öncelik filtreleri, sıralama ve page/limit sayfalama parametreleri uçtan uca doğrulansın.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Musa",
+    "project": "Kalite Güvence",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-06T12:15:00.000Z",
+    "updatedAt": "2026-12-10T10:05:00.000Z"
+  },
+  {
+    "id": "TSK-106",
+    "title": "Raporlama servisi özet endpointlerini hazırla",
+    "description": "GET /reports/completed, GET /reports/pending ve GET /reports/summary servisleri üzerinden durum, öncelik ve kişi dağılım istatistikleri üretilsin.",
+    "status": "in_progress",
+    "priority": "high",
+    "assignee": "Kerem",
+    "project": "Raporlama",
+    "dueDate": "2026-12-16",
+    "createdAt": "2026-12-07T15:00:00.000Z",
+    "updatedAt": "2026-12-14T19:31:40.828Z"
+  },
+  {
+    "id": "TSK-107",
+    "title": "Postman test koleksiyonunu ve ekran görüntülerini ekle",
+    "description": "Tüm temel CRUD ve isteğe bağlı sorgu uç noktaları için örnek istek koleksiyonu dışa aktarılsın ve teslim deposuna eklensin.",
+    "status": "pending",
+    "priority": "high",
+    "assignee": "Zeynep",
+    "project": "Kalite Güvence",
+    "dueDate": "2026-12-18",
+    "createdAt": "2026-12-08T09:20:00.000Z",
+    "updatedAt": "2026-12-08T09:20:00.000Z"
+  },
+  {
+    "id": "TSK-108",
+    "title": "Kurulum notu ve proje tanıtım dokümanını düzenle",
+    "description": "README.md içine kurulum adımları, endpoint listesi ve örnek JSON yanıtları; PROJE_TANITIM.md içine amaç ve senaryo özeti yazılsın.",
+    "status": "pending",
+    "priority": "low",
+    "assignee": "Elif",
+    "project": "Dokümantasyon",
+    "dueDate": "2026-12-20",
+    "createdAt": "2026-12-09T11:45:00.000Z",
+    "updatedAt": "2026-12-09T11:45:00.000Z"
+  }
+]
